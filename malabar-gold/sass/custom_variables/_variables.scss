@@ -1,0 +1,75 @@
+$bootstrap-sass-asset-helper: false !default;
+$browser-context: 16; // Default
+
+@function rem($pixels, $context: $browser-context) {
+    @return #{$pixels/$context}rem;
+}
+
+// Color system
+
+$body-bg:#E5E5E5;
+$body-color:#282828;
+$primary:#9A0056;
+$secondary: #282828;
+$white:#FFFFFF;
+$black:#000;
+$gold:#A78223;
+
+$font-family-sans-serif: 'Inter', sans-serif;
+$font-family-base: 'Inter', sans-serif;
+
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+$font-weight-extrabold: 800;
+
+// $gray-100: #f8f9fa !default;
+// $gray-200: #e9ecef !default;
+$gray-300:#F7F9FB;
+$gray-400:#F9F9F9;
+$gray-500: #D0D0D0;
+$gray-600: #919298;
+$gray-700: #484848;
+// $gray-800: #343a40 !default;
+$gray-900:rgba(45, 47, 57, 0.8);
+
+$border-color: #E6E6E6;
+$card-border-color:#E6E6E6;
+
+$border-color-a:#DBD2B9;
+$border-color-b:#EDC3C3;
+$border-color-c:#C4DBE5;
+$border-color-d:#ECDCB1;
+$border-color-e:#E0BEBE;
+// head tags
+$h1-font-size: rem(26);
+$h2-font-size: rem(22);
+$h3-font-size: rem(20);
+$h4-font-size: rem(18);
+$h5-font-size: rem(16);
+$h6-font-size: rem(14);
+
+// form
+$input-border-radius: 0;
+$input-border-color: $gray-500;
+$input-focus-border-color: $gray-500;
+$input-padding-x :1.25rem;
+$input-padding-y : 1.048rem;
+$input-btn-focus-color:$input-border-color;
+$input-btn-focus-width: 0;
+$input-color: $gray-900;
+$input-placeholder-color:$gray-600;
+$input-border-radius: 0;
+$input-height-sm: 36px;
+$input-border-radius-sm: 0;
+// $input-btn-padding-y:  0.908rem;
+// $input-btn-padding-x: 14.625rem;
+$input-focus-box-shadow:none;
+
+$progress-border-radius:1px;
+$nav-tabs-link-active-color:$primary;
+$nav-tabs-link-active-bg:$white;
+$boxshadow:0px 3px 6px rgba(0, 0, 0, 0.08);
+$border-radious:4px;
+

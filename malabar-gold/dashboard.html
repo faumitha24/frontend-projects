@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>dashboard</title>
+  <link rel="stylesheet" href="styles/common.css">
+  <link rel="stylesheet" href="styles/dashboard.css">
+</head>
+
+<body class="bg-gray-300">
+  <div class="main-wrapper">
+    <!-- header -->
+    <header>
+      <div class="container-fluid bg-primary">
+        <div class="main-header ">
+          <nav class="navbar navbar-expand navbar-white font-sm">
+            <a class="navbar-brand" href="#"><img src="images/logo-white.png"></a>
+            <div class="collapse navbar-collapse">
+              <ul class="navbar-nav ml-auto">
+                <li class="nav-item active notification-bell pt-1">
+                  <a class="nav-link" href="#"> </a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"
+                    aria-haspopup="true" aria-expanded="false">
+                    <img src="images/avatar.png" alt="avatar"
+                      class="rounded-circle avatar-img"><span class="text-white">Dony Joy</span> <i class="icon-arrowdown text-white"></i>
+                  </a>
+                  <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <a class="dropdown-item" href="#">Action</a>
+                    <a class="dropdown-item" href="#">Another action</a>
+                    <div class="dropdown-divider"></div>
+                    <a class="dropdown-item" href="#">Something else here</a>
+                  </div>
+                </li>
+                
+              </ul>
+            </div>
+          </nav>
+        </div>
+      </div>
+      <nav class="navbar menu-nav navbar-expand-lg bg-white">
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mr-auto font-sm font-weight-semibold">
+            <li class="nav-item active ">
+              <a class="nav-link" href="#">Dashboard <span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link" href="#">New Order <span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link" href="#">Process Orders <span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link " href="#">SCM Orders <span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link  " href="#">Purchase Orders <span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link  " href="#">Buffer Stock Order <span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link" href="#">Stock Order <span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link " href="#">Order Closing <span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link  " href="#">Planogram <span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link " href="#">Designs <span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link  " href="#">Reports <span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link  " href="#">Settings <span class="sr-only">(current)</span></a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <section>
+      <div class="filter-section bg-white">
+        <div class="container-fluid d-flex">
+          <div id="reportrange"style=" cursor: pointer;">
+            <i class="icon-calendar"></i>&nbsp;
+            <span></span> <i class="icon-arrowdown"></i>
+          </div>
+          <div class="add-filter d-flex">
+            <div><span class="icon-filter"></span> <span class="">Filter:<span>ALL</span></span></div>
+            <div></div>
+            <div>ADD FILTER</div>
+          </div>
+        </div>
+      </div>
+      <div class="main-content">
+        <div class="container-fluid">
+          <div class="row ">
+            <div class="col-md-9">
+              <div class="graph-section">
+                <div class="border row-first"> 
+                  <div class="row">
+                  <div class="col-md-3 row-first-a">
+                    <div class="card bg-aliceblue">
+                      <div class="card-body">
+                        <h6 class=" text-gray-700 font-weight-medium">Total Order Details </h6>
+                        <div>
+                          <h1 class="text-secondary">456,778,9.00</h1>
+                          <ul class="list-unstyled d-flex justify-content-between">
+                            <li><span class="text-gray-700 font-sm">Pieces</span><br><span class="text-secondary">34,567 </span></li>
+                            <li><span class="text-gray-700 font-sm">Weight</span><br><span class="text-secondary">456,789.00 </span></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card bg-earlydawn">
+                      <div class="card-body">
+                        <h6 class=" text-gray-700 font-weight-medium">Total Order Details </h6>
+                        <div>
+                          <h1 class="text-secondary">456,778,9.00</h1>
+                          <ul class="list-unstyled d-flex justify-content-between">
+                            <li><span class="text-gray-700 font-sm">Pieces</span><br><span class="text-secondary">34,567 </span></li>
+                            <li><span class="text-gray-700 font-sm">Weight</span><br><span class="text-secondary">456,789.00 </span></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card bg-verylightpink">
+                      <div class="card-body">
+                        <h6 class=" text-gray-700 font-weight-medium">Total Order Details </h6>
+                        <div>
+                          <h1 class="text-secondary">456,778,9.00</h1>
+                          <ul class="list-unstyled d-flex justify-content-between">
+                            <li><span class="text-gray-700 font-sm">Pieces</span><br><span class="text-secondary">34,567 </span></li>
+                            <li><span class="text-gray-700 font-sm">Weight</span><br><span class="text-secondary">456,789.00 </span></li>
+                          </ul>
+                        </div>
+                      </div>
+
+                    </div>
+
+                  </div>
+                  <div class="col-md-9 bg-white">
+                    <div class="main-graph">
+                      <div class="row">
+                        <div class="col-md-9">
+                          <ul class="Legend list-unstyled d-md-flex pt-4">
+                            <li class="Legend-item">
+                              <span class="Legend-colorBox bg-green">
+                              </span>
+                              <span class="pl-1 font-weight-medium font-xs">
+                                Total Orders
+                              </span>
+                            </li>
+                            <li class="Legend-item px-4">
+                              <span class="Legend-colorBox bg-yellow">
+                              </span>
+                              <span class="pl-1 font-weight-medium font-xs">
+                                Pending Orders
+                              </span>
+                            </li>
+                            <li class="Legend-item">
+                              <span class="Legend-colorBox bg-pink">
+                              </span>
+                              <span class="pl-1 font-weight-medium font-xs">
+                                Over Due Orders
+                              </span>
+                            </li>
+                          </ul>
+                        </div>
+                        <div class="col-md-3">
+                          <div class="pt-4 text-right"><span class="icon-download text-primary font-sm font-weight-medium"></span ><span class="text-primary font-sm font-weight-medium">Download Report</span></div>
+                        </div>
+                      </div>
+                      <div class="row">
+                        <div class="graph-portion"><img src="images/graph.png"></div>
+                      </div>
+                    </div>
+                  </div>
+                  </div>
+                </div>
+              </div>
+              <div class="pi-sec-center ">
+                <div class="row">
+                  <div class="col-md-4">
+                    <div class="card">
+                      <h3 >New Order<span class="font-xs text-gray-700">(Unassigned Orders)</span></h3>
+                      <div class="card-body">
+                        <div><img src="images/pi.png"></div>
+                        <table class="table">
+                          <thead>
+                            <tr>
+                              <th scope="col" class="border-0 font-sm text-gray-700">Type</th>
+                              <th scope="col" class="border-0 font-sm text-gray-700">PCS</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td class="border-0">
+                                <div class="Legend-item">
+                                  <span class="Legend-colorBox bg-macawbluegreeen">
+                                  </span>
+                                  <span class="Legend-label">
+                                    Total Orders
+                                  </span>
+                                </div>
+                              </td>
+                              <td class="border-0"><span>4,567</span></td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <div class="Legend-item">
+                                  <span class="Legend-colorBox bg-bluezircon">
+                                  </span>
+                                  <span class="Legend-label">
+                                    Total Orders
+                                  </span>
+                                </div>
+                              </td>
+                              <td><span>12</span></td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <div class="Legend-item">
+                                  <span class="Legend-colorBox bg-LightIndigo">
+                                  </span>
+                                  <span class="Legend-label">
+                                    Total Orders
+                                  </span>
+                                </div>
+                              </td>
+                              <td><span>30</span></td>
+                            </tr>
+                          </tbody>
+                        </table>
+                        <div>  <span class="icon-download text-primary font-sm font-weight-medium"></span ><span class="text-primary font-sm font-weight-medium">Download Report</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-4 ">
+                    <div class="card">
+                      <h3 >SCM Orders<span class="font-xs text-gray-700">(Assigned Orders)</span></h3>
+                      <div class="card-body">
+                        <div><img src="images/pi.png"></div>
+                        <table class="table">
+                          <thead>
+                            <tr>
+                              <th scope="col" class="border-0 font-sm text-gray-700">Type</th>
+                              <th scope="col" class="border-0 font-sm text-gray-700">PCS</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td class="border-0">
+                                <div class="Legend-item">
+                                  <span class="Legend-colorBox bg-macawbluegreeen">
+                                  </span>
+                                  <span class="Legend-label">
+                                    Total Orders
+                                  </span>
+                                </div>
+                              </td>
+                              <td class="border-0"><span>4,567</span></td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <div class="Legend-item">
+                                  <span class="Legend-colorBox bg-bluezircon">
+                                  </span>
+                                  <span class="Legend-label">
+                                    Total Orders
+                                  </span>
+                                </div>
+                              </td>
+                              <td><span>12</span></td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <div class="Legend-item">
+                                  <span class="Legend-colorBox bg-LightIndigo">
+                                  </span>
+                                  <span class="Legend-label">
+                                    Total Orders
+                                  </span>
+                                </div>
+                              </td>
+                              <td><span>30</span></td>
+                            </tr>
+                          </tbody>
+                        </table>
+                        <div>  <span class="icon-download text-primary font-sm font-weight-medium"></span ><span class="text-primary font-sm font-weight-medium">Download Report</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-4 ">
+                    <div class="card">
+                      <h3 >Purchase Orders<span class="font-xs text-gray-700">(AX Created Orders)</span></h3>
+                      <div class="card-body">
+                        <div><img src="images/pi.png"></div>
+                        <table class="table">
+                          <thead>
+                            <tr>
+                              <th scope="col" class="border-0 font-sm text-gray-700">Type</th>
+                              <th scope="col" class="border-0 font-sm text-gray-700">PCS</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td class="border-0">
+                                <div class="Legend-item">
+                                  <span class="Legend-colorBox bg-macawbluegreeen">
+                                  </span>
+                                  <span class="Legend-label">
+                                    Total Orders
+                                  </span>
+                                </div>
+                              </td>
+                              <td class="border-0"><span>4,567</span></td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <div class="Legend-item">
+                                  <span class="Legend-colorBox bg-bluezircon">
+                                  </span>
+                                  <span class="Legend-label">
+                                    Total Orders
+                                  </span>
+                                </div>
+                              </td>
+                              <td><span>12</span></td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <div class="Legend-item">
+                                  <span class="Legend-colorBox bg-LightIndigo">
+                                  </span>
+                                  <span class="Legend-label">
+                                    Total Orders
+                                  </span>
+                                </div>
+                              </td>
+                              <td><span>30</span></td>
+                            </tr>
+                          </tbody>
+                        </table>
+                        <div>  <span class="icon-download text-primary font-sm font-weight-medium"></span ><span class="text-primary font-sm font-weight-medium">Download Report</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-3">
+              <!-- gold-rate starts-->
+              <div class="row">
+                <div class="col-md-12">
+                  <div class="card bg-earlydawn gold-rate-box">
+                    <div class="card-body">
+                      <h3>Gold Rate</h3>
+                      <h6 class="text-gold font-weight-medium"><span>Today</span> <span class="font-weight-extrabold">$ 1,950.00</span> <span>(ounce rate)</span> </h6>
+                      <table class="table gold-rate-table">
+                        <thead>
+                          <tr>
+                            <th scope="col" class="border-0">Karat</th>
+                            <th scope="col" class="border-0">Purchase</th>
+                            <th scope="col" class="border-0">Sales</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td class="border-0"><span> 24K</span></td>
+                            <td class="border-0"><span>208.75</span></td>
+                            <td class="border-0"><span> 208.75</span></td>
+                          </tr>
+                          <tr>
+                            <td class=""><span> 24K</span></td>
+                            <td class=""><span>208.75</span></td>
+                            <td class=""><span> 208.75</span></td>
+                          </tr>
+                          <tr>
+                            <td class=""><span> 24K</span></td>
+                            <td class=""><span>208.75</span></td>
+                            <td class=""><span> 208.75</span></td>
+                          </tr>
+                          <tr>
+                            <td class=""><span> 24K</span></td>
+                            <td class=""><span>208.75</span></td>
+                            <td class=""><span> 208.75</span></td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- gold-rate ends-->
+
+              <!-- Picking slip starts-->
+              <div class="row">
+                <div class="col-12">
+                  <div class="card bg-white">
+                    <div class="card-body">
+                      <h3 class="font-weight-normal">Picking Slip</h3>
+                      <div><img src="images/pi.png"></div>
+                      <div class="picking-progressbar">
+                        <ul class="list-unstyled d-flex justify-content-between text-gray-700 font-md">
+                          <li>Vendor</li>
+                          <li>Total</li>
+                        </ul>
+                        <div class="scrollbar">
+                          <ul class="progress-bar-starts list-unstyled overflow">
+                            <li>
+                              <ul class="list-unstyled d-flex justify-content-between font-md">
+                                <li class="text-gray-700">Laxmi</li>
+                                <li>360</li>
+                              </ul>
+                              <div class="progress" style="height:10px;">
+                                <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width:70%"
+                                  aria-valuenow="15" aria-valuemin="0" aria-valuemax="100"></div>
+                                <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 30%"
+                                  aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                              </div>
+                            </li>
+                            <li>
+                              <ul class="list-unstyled d-flex justify-content-between font-md">
+                                <li class="text-gray-700">BAFLAH</li>
+                                <li>480</li>
+                              </ul>
+                              <div class="progress" style="height:10px;">
+                                <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width:80%"
+                                  aria-valuenow="15" aria-valuemin="0" aria-valuemax="100"></div>
+                                <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 20%"
+                                  aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                              </div>
+                            </li>
+                            <li>
+                              <ul class="list-unstyled d-flex justify-content-between font-md">
+                                <li class="text-gray-700">Unigold</li>
+                                <li>350</li>
+                              </ul>
+                              <div class="progress" style="height:10px;">
+                                <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width:60%"
+                                  aria-valuenow="15" aria-valuemin="0" aria-valuemax="100"></div>
+                                <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 40%"
+                                  aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                              </div>
+                            </li>
+                            <li >
+                              <ul class="list-unstyled d-flex justify-content-between font-md">
+                                <li class="text-gray-700">Kenza</li>
+                                <li>490</li>
+                              </ul>
+                              <div class="progress" style="height:10px;">
+                                <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width:35%"
+                                  aria-valuenow="15" aria-valuemin="0" aria-valuemax="100"></div>
+                                <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 65%"
+                                  aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                              </div>
+                            </li>
+                            <li>
+                              <ul class="list-unstyled d-flex justify-content-between font-md">
+                                <li class="text-gray-700">Laxmi</li>
+                                <li>360</li>
+                              </ul>
+                              <div class="progress" style="height:10px;">
+                                <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width:70%"
+                                  aria-valuenow="15" aria-valuemin="0" aria-valuemax="100"></div>
+                                <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 30%"
+                                  aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                              </div>
+                            </li>
+                            <li>
+                              <ul class="list-unstyled d-flex justify-content-between font-md">
+                                <li class="text-gray-700">BAFLAH</li>
+                                <li>480</li>
+                              </ul>
+                              <div class="progress" style="height:10px;">
+                                <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width:80%"
+                                  aria-valuenow="15" aria-valuemin="0" aria-valuemax="100"></div>
+                                <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 20%"
+                                  aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                              </div>
+                            </li>
+                            <li>
+                              <ul class="list-unstyled d-flex justify-content-between font-md">
+                                <li class="text-gray-700">Unigold</li>
+                                <li>350</li>
+                              </ul>
+                              <div class="progress" style="height:10px;">
+                                <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width:60%"
+                                  aria-valuenow="15" aria-valuemin="0" aria-valuemax="100"></div>
+                                <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 40%"
+                                  aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                              </div>
+                            </li>
+                            <li>
+                              <ul class="list-unstyled d-flex justify-content-between font-md">
+                                <li class="text-gray-700">Kenza</li>
+                                <li>490</li>
+                              </ul>
+                              <div class="progress" style="height:10px;">
+                                <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width:35%"
+                                  aria-valuenow="15" aria-valuemin="0" aria-valuemax="100"></div>
+                                <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 65%"
+                                  aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                              </div>
+                            </li>
+
+                          </ul>
+                        </div>
+                        <div><span class="icon-download text-primary font-sm font-weight-medium"></span ><span class="text-primary font-sm font-weight-medium">Download Report</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Picking slip ends-->
+            </div>
+          </div>
+        </div>
+        <div class="container-fluid">
+          <div class="table-bar-view bg-white border">
+            <div class="dashboard-tab">
+              <div class="table-tab-head row" style="flex-wrap:wrap-reverse !important;">
+                <div class="col-md-9">
+                  <div class="row">
+                    <div class="col-12 col-md-6">
+                      <h3 class=" align-self-center">Region Wise Planogram & Order Details (Pcs)</h3>
+                    </div>
+                    <div class="col-md-6">
+
+                      <ul class="nav nav-tabs nav-tab-dashbrd" id="myTab" role="tablist">
+
+                        <li class="nav-item">
+                          <a class="nav-link nav-link-a active" id="home-tab" data-toggle="tab" href="#home" role="tab"
+                            aria-controls="home" aria-selected="true"><span class="icon-listview-table"><span class="path2"></span></span></a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="nav-link nav-link-b" id="profile-tab" data-toggle="tab" href="#profile" role="tab"
+                            aria-controls="profile" aria-selected="true"><span
+                              class="icon-list-view-bargraph"></span></a>
+                        </li>
+
+                      </ul>
+                    </div>
+                  </div>
+
+                </div>
+                <div class="col-md-3  text-right">  <span class="icon-download text-primary font-sm font-weight-medium"></span ><span class="text-primary font-sm font-weight-medium">Download Report</span></div>
+              </div>
+              <div class="tab-content" id="myTabContent">
+                <div class="tab-pane fade show active" id="home" role="tabpanel" aria-labelledby="home-tab">
+                  <!-- <table class="table aa table-responsive" width="100%">
+                    <col>
+                    <colgroup span="2"></colgroup>
+                    <colgroup span="2"></colgroup>
+                    <tr class="region-table-head">
+                      <td rowspan="2" >Region</td>
+                      <th colspan="5" scope="colgroup"class="bg-aliceblue">Planogram</th>
+                      <th colspan="3" scope="colgroup" class="bg-earlydawn">Order</th>
+                      <th colspan="3" scope="colgroup" class="bg-verylightpink"><span>(16/09/2021)</span><span>Sales Details</span></th>
+                    </tr>
+                    <tr class="region-table-head-a">
+                      <th scope="col">Total</th>
+                      <th scope="col">Stock</th>
+                      <th scope="col">Pipe Line</th>
+                      <th scope="col">Shot</th>
+                      <th scope="col">Excess</th>
+                      <th scope="col">Total</th>
+                      <th scope="col">Pending</th>
+                      <th scope="col">Over Due</th>
+                      <th scope="col">Gold</th>
+                      <th scope="col">Diamond</th>
+                      <th scope="col">Total Value</th>
+                    </tr>
+                    <tr class="region-table-head-a">
+                      <th scope="row">UAE</th>
+                      <td>234,556</td>
+                      <td>211,100</td>
+                      <td>164,189</td>
+                      <td>(140,733)</td>
+                      <td>456</td>
+                      <td>23,456.00</td>
+                      <td>456.00</td>
+                      <td>182.00</td>
+                      <td>23,456.00</td>
+                      <td>456,998.00</td>
+                      <td>182.00</td>
+                    </tr>
+                    <tr class="region-table-head-a">
+                      <th scope="row">OMAN</th>
+                      <td>234,556</td>
+                      <td>211,100</td>
+                      <td>164,189</td>
+                      <td>(140,733)</td>
+                      <td>456</td>
+                      <td>23,456.00</td>
+                      <td>456.00</td>
+                      <td>182.00</td>
+                      <td>23,456.00</td>
+                      <td>456,998.00</td>
+                      <td>182.00</td>
+                    </tr>
+                    <tr class="region-table-head-a">
+                      <th scope="row">SAUDI</th>
+                      <td>234,556</td>
+                      <td>211,100</td>
+                      <td>164,189</td>
+                      <td>(140,733)</td>
+                      <td>456</td>
+                      <td>23,456.00</td>
+                      <td>456.00</td>
+                      <td>182.00</td>
+                      <td>23,456.00</td>
+                      <td>456,998.00</td>
+                      <td>182.00</td>
+                    </tr>
+                    <tr class="region-table-head-a">
+                      <th scope="row">KUWAIT</th>
+                      <td>234,556</td>
+                      <td>211,100</td>
+                      <td>164,189</td>
+                      <td>(140,733)</td>
+                      <td>456</td>
+                      <td>23,456.00</td>
+                      <td>456.00</td>
+                      <td>182.00</td>
+                      <td>23,456.00</td>
+                      <td>456,998.00</td>
+                      <td>182.00</td>
+                    </tr>
+                    <tr class="region-table-head-a">
+                      <th scope="row">SINGAPORE</th>
+                      <td>234,556</td>
+                      <td>211,100</td>
+                      <td>164,189</td>
+                      <td>(140,733)</td>
+                      <td>456</td>
+                      <td>23,456.00</td>
+                      <td>456.00</td>
+                      <td>182.00</td>
+                      <td>23,456.00</td>
+                      <td>456,998.00</td>
+                      <td>182.00</td>
+                    </tr>
+                    <tr class="region-table-head-a">
+                      <th scope="row">MALAYSIA</th>
+                      <td>234,556</td>
+                      <td>211,100</td>
+                      <td>164,189</td>
+                      <td>(140,733)</td>
+                      <td>456</td>
+                      <td>23,456.00</td>
+                      <td>456.00</td>
+                      <td>182.00</td>
+                      <td>23,456.00</td>
+                      <td>456,998.00</td>
+                      <td>182.00</td>
+                    </tr>
+                    <tr class="region-table-head-a">
+                      <th scope="row">BAHRAIN</th>
+                      <td>234,556</td>
+                      <td>211,100</td>
+                      <td>164,189</td>
+                      <td>(140,733)</td>
+                      <td>456</td>
+                      <td>23,456.00</td>
+                      <td>456.00</td>
+                      <td>182.00</td>
+                      <td>23,456.00</td>
+                      <td>456,998.00</td>
+                      <td>182.00</td>
+                    </tr>
+                    <tr class="region-table-head-a">
+                      <th scope="row">AMERICA</th>
+                      <td>234,556</td>
+                      <td>211,100</td>
+                      <td>164,189</td>
+                      <td>(140,733)</td>
+                      <td>456</td>
+                      <td>23,456.00</td>
+                      <td>456.00</td>
+                      <td>182.00</td>
+                      <td>23,456.00</td>
+                      <td>456,998.00</td>
+                      <td>182.00</td>
+                    </tr>
+
+
+                  </table> -->
+                   
+                </div>
+                <div class="tab-pane fade" id="profile" role="tabpanel" aria-labelledby="profile-tab">
+                  <!-- <table class=" table table-responsive">
+                    <col>
+                    <colgroup span="2"></colgroup>
+                    <colgroup span="2"></colgroup>
+                    <tr>
+                      <td rowspan="2" class="font-md">Region</td>
+                      <th colspan="5" scope="colgroup" class="font-weight-semibold font-md">Planogram</th>
+                      <th colspan="3" scope="colgroup" class="font-weight-semibold font-md">Order</th>
+                      <th colspan="3" scope="colgroup" class="font-weight-semibold font-md"><span>(16/09/2021)</span><span>Sales Details</span></th>
+                    </tr>
+                    <tr class="bar-graph-table">
+                      <th scope="col"><span class="Legend-colorBox bg-green"></span><span
+                          class="Legend-label font-xs">Total</span></th>
+                      <th scope="col"><span class="Legend-colorBox bg-macawbluegreeen"></span><span
+                          class="Legend-label font-xs">Stock</span></th>
+                      <th scope="col"><span class="Legend-colorBox bg-LightIndigo"></span><span
+                          class="Legend-label font-xs">Pipe Line</span></th>
+                      <th scope="col"><span class="Legend-colorBox bg-yellow"></span><span
+                          class="Legend-label font-xs">Shot</span></th>
+                      <th scope="col"><span class="Legend-colorBox bg-orange"></span><span
+                          class="Legend-label font-xs">Excess</span></th>
+                      <th scope="col"><span class="Legend-colorBox bg-green"></span><span
+                          class="Legend-label font-xs">Total</span></th>
+                      <th scope="col"><span class="Legend-colorBox bg-macawbluegreeen"></span><span
+                          class="Legend-label font-xs">Pending</span></th>
+                      <th scope="col"><span class="Legend-colorBox bg-LightIndigo"></span><span
+                          class="Legend-label font-xs">Over Due</span></th>
+                      <th scope="col"><span class="Legend-colorBox bg-lightyellow"></span><span
+                          class="Legend-label font-xs">Gold</span></th>
+                      <th scope="col"><span class="Legend-colorBox bg-lightskyblue"></span><span
+                          class="Legend-label font-xs">Diamond</span></th>
+                      <th scope="col"><span class="Legend-colorBox bg-macawbluegreeen"></span><span
+                          class="Legend-label font-xs">Total Value</span></th>
+                    </tr>
+                    <tr class="bar-graph-table">
+                      <th scope="row" class="font-normal">UAE</th>
+                      <td colspan="5">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-green" role="progressbar" style="width:20%" aria-valuenow="15"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-yellow" role="progressbar" style="width: 10%" aria-valuenow="30"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-orange" role="progressbar" style="width: 20%" aria-valuenow="30"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                      <td colspan="3">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-green" role="progressbar" style="width:70%" aria-valuenow="40"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                      <td colspan="3">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-lightyellow" role="progressbar" style="width:70%"
+                            aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-lightskyblue" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr class="bar-graph-table">
+                      <th scope="row" class="font-normal">OMAN</th>
+                      <td colspan="5">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-green" role="progressbar" style="width:20%" aria-valuenow="15"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-yellow" role="progressbar" style="width: 10%" aria-valuenow="30"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-orange" role="progressbar" style="width: 20%" aria-valuenow="30"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                      <td colspan="3">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-green" role="progressbar" style="width:70%" aria-valuenow="40"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                      <td colspan="3">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-lightyellow" role="progressbar" style="width:70%"
+                            aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-lightskyblue" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr class="bar-graph-table">
+                      <th scope="row" class="font-normal">SAUDI</th>
+                      <td colspan="5">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-green" role="progressbar" style="width:20%" aria-valuenow="15"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-yellow" role="progressbar" style="width: 10%" aria-valuenow="30"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-orange" role="progressbar" style="width: 20%" aria-valuenow="30"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                      <td colspan="3">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-green" role="progressbar" style="width:70%" aria-valuenow="40"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                      <td colspan="3">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-lightyellow" role="progressbar" style="width:70%"
+                            aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-lightskyblue" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr class="bar-graph-table">
+                      <th scope="row" class="font-normal">KUWAIT</th>
+                      <td colspan="5">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-green" role="progressbar" style="width:20%" aria-valuenow="15"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-yellow" role="progressbar" style="width: 10%" aria-valuenow="30"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-orange" role="progressbar" style="width: 20%" aria-valuenow="30"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                      <td colspan="3">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-green" role="progressbar" style="width:70%" aria-valuenow="40"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                      <td colspan="3">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-lightyellow" role="progressbar" style="width:70%"
+                            aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-lightskyblue" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr class="bar-graph-table">
+                      <th scope="row" class="font-normal">SINGAPORE</th>
+                      <td colspan="5">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-green" role="progressbar" style="width:20%" aria-valuenow="15"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-yellow" role="progressbar" style="width: 10%" aria-valuenow="30"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-orange" role="progressbar" style="width: 20%" aria-valuenow="30"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                      <td colspan="3">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-green" role="progressbar" style="width:70%" aria-valuenow="40"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                      <td colspan="3">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-lightyellow" role="progressbar" style="width:70%"
+                            aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-lightskyblue" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                    </tr >
+                    <tr class="bar-graph-table">
+                      <th scope="row" class="font-normal">MALAYSIA</th>
+                      <td colspan="5">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-green" role="progressbar" style="width:20%" aria-valuenow="15"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-yellow" role="progressbar" style="width: 10%" aria-valuenow="30"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-orange" role="progressbar" style="width: 20%" aria-valuenow="30"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                      <td colspan="3">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-green" role="progressbar" style="width:70%" aria-valuenow="40"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                      <td colspan="3">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-lightyellow" role="progressbar" style="width:70%"
+                            aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-lightskyblue" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr class="bar-graph-table">
+                      <th scope="row" class="font-normal">BAHRAIN</th>
+                      <td colspan="5">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-green" role="progressbar" style="width:20%" aria-valuenow="15"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-yellow" role="progressbar" style="width: 10%" aria-valuenow="30"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-orange" role="progressbar" style="width: 20%" aria-valuenow="30"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                      <td colspan="3">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-green" role="progressbar" style="width:70%" aria-valuenow="40"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                      <td colspan="3">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-lightyellow" role="progressbar" style="width:70%"
+                            aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-lightskyblue" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr class="bar-graph-table">
+                      <th scope="row" class="font-normal">AMERICA</th>
+                      <td colspan="5">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-green" role="progressbar" style="width:20%" aria-valuenow="15"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-yellow" role="progressbar" style="width: 10%" aria-valuenow="30"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-orange" role="progressbar" style="width: 20%" aria-valuenow="30"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                      <td colspan="3">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-green" role="progressbar" style="width:70%" aria-valuenow="40"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-LightIndigo" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                      <td colspan="3">
+                        <div class="progress" style="height:10px;">
+                          <div class="progress-bar bg-lightyellow" role="progressbar" style="width:70%"
+                            aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-lightskyblue" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                          <div class="progress-bar bg-macawbluegreeen" role="progressbar" style="width: 30%"
+                            aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </td>
+                    </tr>
+                  </table> -->
+                   
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"
+    integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+    crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"
+    integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6"
+    crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.22.1/moment.min.js"></script>
+  <script src="js/daterangepicker.js"></script>
+  <script>
+  
+    // if no Webkit browser
+    (function () {
+      let isChrome = /Chrome/.test(navigator.userAgent) && /Google Inc/.test(navigator.vendor);
+      let isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+      let scrollbarDiv = document.querySelector('.scrollbar');
+      if (!isChrome && !isSafari) {
+        scrollbarDiv.innerHTML = 'You need Webkit browser to run this code';
+      }
+    })();
+    // date range picker
+    $(function () {
+
+      var start = moment().subtract(29, 'days');
+      var end = moment();
+
+      function cb(start, end) {
+        $('#reportrange span').html(start.format('D.MM.YYYY') + ' - ' + end.format('D.MM.YYYY'));
+      }
+
+      $('#reportrange').daterangepicker({
+        startDate: start,
+        endDate: end,
+        ranges: {
+          'All': [moment(), moment()],
+          'Today': [moment().subtract(1, 'days'), moment().subtract(1, 'days')],
+          'Last Week': [moment().subtract(6, 'days'), moment()],
+          'This Month': [moment().subtract(29, 'days'), moment()],
+          'Last 3 Month': [moment().startOf('month'), moment().endOf('month')],
+          'Last 6 Month': [moment().subtract(1, 'month').startOf('month'), moment().subtract(1, 'month').endOf('month')]
+        }
+      }, cb);
+
+      cb(start, end);
+
+    });
+  
+  </script>
+</body>
+
+</html>

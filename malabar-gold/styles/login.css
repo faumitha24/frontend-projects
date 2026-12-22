@@ -1,0 +1,37 @@
+/* line 3, malabar-gold/sass/login.scss */
+
+.login-form {
+  max-width: 626px;
+  padding: 65px 52px 70px 52px;
+  margin-top: 110px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.18);
+}
+
+/* line 12, malabar-gold/sass/login.scss */
+
+.forgot-pass {
+  border-bottom: 1px solid rgba(45, 47, 57, 0.8);
+}
+
+/* line 15, malabar-gold/sass/login.scss */
+
+.login-btn {
+  margin-top: 24px;
+}
+
+/* line 17, malabar-gold/sass/login.scss */
+
+.login-btn .btn {
+  border-radius: 0 !important;
+  width: 100%;
+}
+
+/*# sourceMappingURL=../../sass */
+
+@media (max-width: 767.98px) {
+  /* line 3, malabar-gold/sass/login.scss */
+
+  .login-form {
+    margin-top: 50px;
+  }
+}

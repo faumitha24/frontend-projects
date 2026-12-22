@@ -1,0 +1,241 @@
+@import "./custom_variables/variables";
+@import "./bootstrap";
+@import "./custom_variables/font-face";
+@import "./layout/header";
+@import "./plugins/icomoon";
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;	
+}
+
+html {
+    // font-size: 81.3%;
+    scroll-behavior: smooth;
+    background:$gray-300;
+
+    // @include media-breakpoint-up(md) {
+    //     font-size: 87.5%;
+    // }
+
+    // @include media-breakpoint-up(lg) {
+    //     font-size: 100%;
+    // }
+
+    // html[dir='ltr'] & {
+    //     font-family: $font-family-sans-serif;
+    // }
+
+    // @include media-breakpoint-down (sm) {
+    //     .h3-sm {
+    //         font-size: 17px;
+    //     }
+
+    //     .h4-sm {
+    //         font-size: 15px;
+    //     }
+    // }
+}
+
+body {
+    font-size: rem(16);
+    background:$gray-300;
+    // html[dir='ltr'] & {
+    //     text-align: left;
+    // }
+}
+
+a {
+    // color:#c4c4c4;
+    // transition: color .3s;
+
+    &:hover {
+        text-decoration: none;
+    }
+}
+
+
+h1,h2,h3,h4,h5,h6{
+    font-weight: $font-weight-normal !important;
+}
+// fontsize
+$fontsize: ("xxxs": 10px,
+    "xxs": 11px,
+    "xs": 12px,
+    "sm": 13px,
+    "normal": rem(14),
+    "md": rem(15),
+    "base": rem(16),
+    "lg": rem(18),
+    "xl": rem(20),
+    "xxl": rem(25.63),
+);
+
+@each $name,
+$size in $fontsize {
+    .font-#{$name} {
+        font-size: $size !important;
+    }
+}
+//gray-colour
+@each $name,
+$color in $grays {
+    .text-gray-#{$name} {
+        color: $color;
+    }
+
+    .bg-gray-#{$name} {
+        background-color: $color;
+    }
+}
+
+// custom colour
+
+$custom-colors: (
+    "yellow":#F9B249,
+    "green": #1EBA83,
+    "pink":#FF6C79,
+    "LightIndigo":#5957C0,
+    "bluezircon": #5FFFE2,
+    "macawbluegreeen": #28BFC9,
+    "aliceblue":#ECF9FF,
+    "earlydawn":#FFF9E9,
+    "verylightpink":#FFF3F3,
+     "orange": #FE7C1F,
+      "lightyellow":#F0BB33,
+    "lightskyblue":#A7F9F9,
+    "orange-dark":#FF6F07
+
+);
+@each $name,
+$color in $custom-colors {
+    .bg-#{$name} {
+        background-color: $color !important;
+    }
+}
+// fontweight
+.font-weight-medium{
+    font-weight: $font-weight-medium;
+}
+.font-weight-semibold{
+    font-weight: $font-weight-semibold;
+}
+.font-weight-extrabold{
+    font-weight:$font-weight-extrabold;
+}
+
+.form-control {
+  height: auto !important;
+}
+.btn{
+    height: auto !important;
+}
+
+
+.gutter {
+    &-5 {
+        margin-left: -5px !important;
+        margin-right: -5px !important;
+
+        & > [class^='col'] {
+            padding-left: 5px !important;
+            padding-right: 5px !important;
+        }
+    }
+
+    &-8 {
+        margin-left: -8px !important;
+        margin-right: -8px !important;
+
+        & > [class^='col'] {
+            padding-left: 8px !important;
+            padding-right: 8px !important;
+        }
+    }
+
+    &-10 {
+        margin-left: -10px !important;
+        margin-right: -10px !important;
+
+        & > [class^='col'] {
+            padding-left: 10px !important;
+            padding-right: 10px !important;
+        }
+    }
+
+    &-12 {
+        margin-left: -12px !important;
+        margin-right: -12px !important;
+
+        & > [class^='col'] {
+            padding-left: 12px !important;
+            padding-right: 12px !important;
+        }
+    }
+}
+.px-5px{
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.pt-20{
+    padding-top: 20px;
+}
+.pb-20{
+    padding-bottom: 20px;
+}
+.pl-20{
+    padding-left: 20px;
+}
+.pr-20{
+    padding-right: 20px;
+}
+
+// checkbox
+input[type="checkbox"]:not(:checked),[type="checkbox"]:checked {
+    visibility: hidden;
+    position: absolute;
+}
+[type="checkbox"]:not(:checked)+label,[type="checkbox"]:checked+label {
+    position: relative;
+    padding: 5px 0 5px 28px;
+    cursor: pointer;
+    font-size: 13px;
+    line-height: 1;
+}
+
+[type="checkbox"]:not(:checked)+label:before,[type="checkbox"]:checked+label:before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 20px;
+    height: 20px; 
+    border: 1px solid #ddd;
+    background: $white;
+    border-radius: 2px;
+}
+[type="checkbox"]:checked+label:before{
+    background: $primary;
+    border-color:$primary;
+}
+[type="checkbox"]:not(:checked)+label:after,[type="checkbox"]:checked+label:after {
+    content: "\2714";
+    position: absolute;
+    top: 2px;
+    left: 0;
+    font-size: 12px;
+    color: $white;
+    transition: all .2s;
+    line-height: 20px;
+    text-align: center;
+    width: 20px;
+}
+[type="checkbox"]:not(:checked)+label:after {
+    opacity: 0;
+}
+[type="checkbox"]:checked+label:after{
+    opacity:1; 
+}
+.brdr-radious{
+    border-radius: $border-radious;
+}
